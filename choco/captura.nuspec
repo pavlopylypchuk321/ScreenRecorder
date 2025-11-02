@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
+  <metadata>
+    <id>screenrecorder</id>
+    <version>8.0.0</version>
+    <title>ScreenRecorder</title>
+    <authors>ScreenRecorder</authors>
+    <projectUrl></projectUrl>
+    <projectSourceUrl></projectSourceUrl>
+    <iconUrl></iconUrl>
+    <licenseUrl></licenseUrl>
+    <packageSourceUrl></packageSourceUrl>
+    <bugTrackerUrl></bugTrackerUrl>
+    <docsUrl></docsUrl>
+    <mailingListUrl></mailingListUrl>
+    <copyright>(c) 2018</copyright>
+    <tags>screenrecorder screen capture recording loopback screenshot screencast</tags>
+    <summary>Capture Screen/Audio/Cursor/Clicks/Keystrokes</summary>
+    <description>
+ScreenRecorder is an application to capture Screen/Audio/Cursor/Clicks/Keystrokes.
+    </description>
+    <releaseNotes></releaseNotes>
+  </metadata>
+  <files>
+    <file src="tools\**" target="tools" />
+  </files>
+</package>
